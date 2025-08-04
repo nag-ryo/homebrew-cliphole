@@ -2,7 +2,7 @@ class Cliphole < Formula
   desc "A tiny black hole for your clipboard history"
   homepage "https://github.com/nag-ryo/cliphole"
   url "https://github.com/nag-ryo/cliphole/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
+  sha256 "e7aeb5bc977611559ad361ced5677b921128a4d82092c5946b95ef48b2b0b254"
   license "MIT"
 
   depends_on "fzf"
